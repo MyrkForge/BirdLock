@@ -1,0 +1,10 @@
+{
+  "name": "BirdLock",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/MyrkForge/BirdLock",
+  "description": "Client-side companion for VKTR/TargetLockOn that enables locking onto ambient Valheim birds (Crows and Seagulls) on vanilla dedicated servers.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202",
+    "VKTR-TargetLockOn-0.9.0"
+  ]
+}
